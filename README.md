@@ -8,6 +8,9 @@ one of eight white blood cell types. On the held-out test split it reaches a mac
 
 ![Test split: input, ground truth, prediction](results/test_split_predictions.jpg)
 
+*Figure from the thesis training notebook. Lymphoblasts show up white because that notebook had no
+color for class 8.*
+
 ## Results
 
 Best checkpoint (epoch 95 of 100) on the test split: 795 images that were not used for training
