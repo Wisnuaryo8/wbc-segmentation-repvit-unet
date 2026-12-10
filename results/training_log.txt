@@ -1,0 +1,1733 @@
+--- Memulai Training untuk 100 Epochs ---
+Model dengan Dice validasi terbaik akan disimpan di: /kaggle/working/repvit_m1_5.dist_450e_in1k_unet_best_dice_val.pth
+Epoch 1/100 - Training...
+  Current Learning Rate: 1.0e-04
+----------------------------------------------------------------------
+Epoch 1/100 | Waktu: 150.52 dtk
+  Loss (Tr/Val)        : 1.2795 / 1.1226
+  Dice Makro (Tr/Val)  : 0.1543 / 0.4321
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9906
+    Eosinofil : 0.0000
+    Erytrhoblast: 0.1255
+    Limfosit  : 0.0000
+    Monosit   : 0.7407
+    Myeloblast: 0.7973
+    Neutrofil : 0.0001
+    Basofil   : 0.7255
+    Limfoblast: 0.5094
+----------------------------------------------------------------------
+Epoch 1: Val Dice Makro ↑ 0.4321. Model disimpan.
+Epoch 2/100 - Training...
+  Current Learning Rate: 1.0e-04
+----------------------------------------------------------------------
+Epoch 2/100 | Waktu: 156.80 dtk
+  Loss (Tr/Val)        : 1.0457 / 1.0158
+  Dice Makro (Tr/Val)  : 0.4083 / 0.4372
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9901
+    Eosinofil : 0.0000
+    Erytrhoblast: 0.0990
+    Limfosit  : 0.0000
+    Monosit   : 0.6931
+    Myeloblast: 0.8122
+    Neutrofil : 0.0021
+    Basofil   : 0.7589
+    Limfoblast: 0.5790
+----------------------------------------------------------------------
+Epoch 2: Val Dice Makro ↑ 0.4372. Model disimpan.
+Epoch 3/100 - Training...
+  Current Learning Rate: 1.0e-04
+----------------------------------------------------------------------
+Epoch 3/100 | Waktu: 153.97 dtk
+  Loss (Tr/Val)        : 0.9279 / 0.8825
+  Dice Makro (Tr/Val)  : 0.4817 / 0.5555
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9937
+    Eosinofil : 0.0000
+    Erytrhoblast: 0.1105
+    Limfosit  : 0.0001
+    Monosit   : 0.7285
+    Myeloblast: 0.7226
+    Neutrofil : 0.7387
+    Basofil   : 0.8855
+    Limfoblast: 0.8196
+----------------------------------------------------------------------
+Epoch 3: Val Dice Makro ↑ 0.5555. Model disimpan.
+Epoch 4/100 - Training...
+  Current Learning Rate: 1.0e-04
+----------------------------------------------------------------------
+Epoch 4/100 | Waktu: 153.93 dtk
+  Loss (Tr/Val)        : 0.8253 / 0.7731
+  Dice Makro (Tr/Val)  : 0.5988 / 0.6620
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9953
+    Eosinofil : 0.0000
+    Erytrhoblast: 0.0254
+    Limfosit  : 0.7510
+    Monosit   : 0.8417
+    Myeloblast: 0.8983
+    Neutrofil : 0.6452
+    Basofil   : 0.9257
+    Limfoblast: 0.8758
+----------------------------------------------------------------------
+Epoch 4: Val Dice Makro ↑ 0.6620. Model disimpan.
+Epoch 5/100 - Training...
+  Current Learning Rate: 1.0e-04
+----------------------------------------------------------------------
+Epoch 5/100 | Waktu: 154.00 dtk
+  Loss (Tr/Val)        : 0.7350 / 0.6954
+  Dice Makro (Tr/Val)  : 0.6676 / 0.6989
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9964
+    Eosinofil : 0.0000
+    Erytrhoblast: 0.2451
+    Limfosit  : 0.8239
+    Monosit   : 0.8930
+    Myeloblast: 0.7424
+    Neutrofil : 0.7711
+    Basofil   : 0.9210
+    Limfoblast: 0.8967
+----------------------------------------------------------------------
+Epoch 5: Val Dice Makro ↑ 0.6989. Model disimpan.
+Epoch 6/100 - Training...
+  Current Learning Rate: 9.9e-05
+----------------------------------------------------------------------
+Epoch 6/100 | Waktu: 153.38 dtk
+  Loss (Tr/Val)        : 0.6607 / 0.6302
+  Dice Makro (Tr/Val)  : 0.7422 / 0.7853
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9968
+    Eosinofil : 0.0000
+    Erytrhoblast: 0.8057
+    Limfosit  : 0.8486
+    Monosit   : 0.9058
+    Myeloblast: 0.7701
+    Neutrofil : 0.8967
+    Basofil   : 0.9350
+    Limfoblast: 0.9087
+----------------------------------------------------------------------
+Epoch 6: Val Dice Makro ↑ 0.7853. Model disimpan.
+Epoch 7/100 - Training...
+  Current Learning Rate: 9.9e-05
+----------------------------------------------------------------------
+Epoch 7/100 | Waktu: 153.82 dtk
+  Loss (Tr/Val)        : 0.5916 / 0.5605
+  Dice Makro (Tr/Val)  : 0.8714 / 0.9150
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9961
+    Eosinofil : 0.9468
+    Erytrhoblast: 0.8540
+    Limfosit  : 0.8591
+    Monosit   : 0.8796
+    Myeloblast: 0.9386
+    Neutrofil : 0.9061
+    Basofil   : 0.9363
+    Limfoblast: 0.9187
+----------------------------------------------------------------------
+Epoch 7: Val Dice Makro ↑ 0.9150. Model disimpan.
+Epoch 8/100 - Training...
+  Current Learning Rate: 9.9e-05
+----------------------------------------------------------------------
+Epoch 8/100 | Waktu: 153.36 dtk
+  Loss (Tr/Val)        : 0.5238 / 0.5079
+  Dice Makro (Tr/Val)  : 0.9282 / 0.9183
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9967
+    Eosinofil : 0.9561
+    Erytrhoblast: 0.8492
+    Limfosit  : 0.8326
+    Monosit   : 0.8907
+    Myeloblast: 0.9549
+    Neutrofil : 0.9273
+    Basofil   : 0.9350
+    Limfoblast: 0.9224
+----------------------------------------------------------------------
+Epoch 8: Val Dice Makro ↑ 0.9183. Model disimpan.
+Epoch 9/100 - Training...
+  Current Learning Rate: 9.8e-05
+----------------------------------------------------------------------
+Epoch 9/100 | Waktu: 152.86 dtk
+  Loss (Tr/Val)        : 0.4659 / 0.4439
+  Dice Makro (Tr/Val)  : 0.9369 / 0.9300
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9972
+    Eosinofil : 0.9591
+    Erytrhoblast: 0.8859
+    Limfosit  : 0.8403
+    Monosit   : 0.9326
+    Myeloblast: 0.9549
+    Neutrofil : 0.9181
+    Basofil   : 0.9616
+    Limfoblast: 0.9207
+----------------------------------------------------------------------
+Epoch 9: Val Dice Makro ↑ 0.9300. Model disimpan.
+Epoch 10/100 - Training...
+  Current Learning Rate: 9.8e-05
+----------------------------------------------------------------------
+Epoch 10/100 | Waktu: 153.87 dtk
+  Loss (Tr/Val)        : 0.4133 / 0.3998
+  Dice Makro (Tr/Val)  : 0.9460 / 0.9165
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9972
+    Eosinofil : 0.9328
+    Erytrhoblast: 0.8638
+    Limfosit  : 0.7922
+    Monosit   : 0.9056
+    Myeloblast: 0.9672
+    Neutrofil : 0.9173
+    Basofil   : 0.9465
+    Limfoblast: 0.9262
+----------------------------------------------------------------------
+Epoch 11/100 - Training...
+  Current Learning Rate: 9.8e-05
+----------------------------------------------------------------------
+Epoch 11/100 | Waktu: 152.73 dtk
+  Loss (Tr/Val)        : 0.3655 / 0.3412
+  Dice Makro (Tr/Val)  : 0.9505 / 0.9452
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9976
+    Eosinofil : 0.9564
+    Erytrhoblast: 0.9190
+    Limfosit  : 0.8891
+    Monosit   : 0.9532
+    Myeloblast: 0.9594
+    Neutrofil : 0.9419
+    Basofil   : 0.9611
+    Limfoblast: 0.9291
+----------------------------------------------------------------------
+Epoch 11: Val Dice Makro ↑ 0.9452. Model disimpan.
+Epoch 12/100 - Training...
+  Current Learning Rate: 9.7e-05
+----------------------------------------------------------------------
+Epoch 12/100 | Waktu: 156.28 dtk
+  Loss (Tr/Val)        : 0.3184 / 0.3040
+  Dice Makro (Tr/Val)  : 0.9547 / 0.9380
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9975
+    Eosinofil : 0.9549
+    Erytrhoblast: 0.9020
+    Limfosit  : 0.8806
+    Monosit   : 0.9435
+    Myeloblast: 0.9699
+    Neutrofil : 0.9045
+    Basofil   : 0.9578
+    Limfoblast: 0.9313
+----------------------------------------------------------------------
+Epoch 13/100 - Training...
+  Current Learning Rate: 9.7e-05
+----------------------------------------------------------------------
+Epoch 13/100 | Waktu: 158.39 dtk
+  Loss (Tr/Val)        : 0.2723 / 0.2633
+  Dice Makro (Tr/Val)  : 0.9616 / 0.9408
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9973
+    Eosinofil : 0.9553
+    Erytrhoblast: 0.9157
+    Limfosit  : 0.9027
+    Monosit   : 0.9173
+    Myeloblast: 0.9661
+    Neutrofil : 0.9232
+    Basofil   : 0.9537
+    Limfoblast: 0.9357
+----------------------------------------------------------------------
+Epoch 14/100 - Training...
+  Current Learning Rate: 9.6e-05
+----------------------------------------------------------------------
+Epoch 14/100 | Waktu: 157.57 dtk
+  Loss (Tr/Val)        : 0.2300 / 0.2224
+  Dice Makro (Tr/Val)  : 0.9613 / 0.9366
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9973
+    Eosinofil : 0.9463
+    Erytrhoblast: 0.9138
+    Limfosit  : 0.8662
+    Monosit   : 0.9302
+    Myeloblast: 0.9719
+    Neutrofil : 0.9448
+    Basofil   : 0.9538
+    Limfoblast: 0.9052
+----------------------------------------------------------------------
+Epoch 15/100 - Training...
+  Current Learning Rate: 9.5e-05
+----------------------------------------------------------------------
+Epoch 15/100 | Waktu: 159.06 dtk
+  Loss (Tr/Val)        : 0.1929 / 0.1816
+  Dice Makro (Tr/Val)  : 0.9660 / 0.9504
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9978
+    Eosinofil : 0.9605
+    Erytrhoblast: 0.9307
+    Limfosit  : 0.9062
+    Monosit   : 0.9411
+    Myeloblast: 0.9744
+    Neutrofil : 0.9398
+    Basofil   : 0.9651
+    Limfoblast: 0.9379
+----------------------------------------------------------------------
+Epoch 15: Val Dice Makro ↑ 0.9504. Model disimpan.
+Epoch 16/100 - Training...
+  Current Learning Rate: 9.5e-05
+----------------------------------------------------------------------
+Epoch 16/100 | Waktu: 154.01 dtk
+  Loss (Tr/Val)        : 0.1591 / 0.1556
+  Dice Makro (Tr/Val)  : 0.9698 / 0.9488
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9975
+    Eosinofil : 0.9676
+    Erytrhoblast: 0.9382
+    Limfosit  : 0.9152
+    Monosit   : 0.9150
+    Myeloblast: 0.9711
+    Neutrofil : 0.9522
+    Basofil   : 0.9457
+    Limfoblast: 0.9366
+----------------------------------------------------------------------
+Epoch 17/100 - Training...
+  Current Learning Rate: 9.4e-05
+----------------------------------------------------------------------
+Epoch 17/100 | Waktu: 154.88 dtk
+  Loss (Tr/Val)        : 0.1315 / 0.1283
+  Dice Makro (Tr/Val)  : 0.9724 / 0.9521
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9978
+    Eosinofil : 0.9665
+    Erytrhoblast: 0.9079
+    Limfosit  : 0.9280
+    Monosit   : 0.9422
+    Myeloblast: 0.9593
+    Neutrofil : 0.9592
+    Basofil   : 0.9626
+    Limfoblast: 0.9451
+----------------------------------------------------------------------
+Epoch 17: Val Dice Makro ↑ 0.9521. Model disimpan.
+Epoch 18/100 - Training...
+  Current Learning Rate: 9.3e-05
+----------------------------------------------------------------------
+Epoch 18/100 | Waktu: 152.97 dtk
+  Loss (Tr/Val)        : 0.1104 / 0.1094
+  Dice Makro (Tr/Val)  : 0.9735 / 0.9577
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9982
+    Eosinofil : 0.9705
+    Erytrhoblast: 0.9318
+    Limfosit  : 0.9254
+    Monosit   : 0.9612
+    Myeloblast: 0.9807
+    Neutrofil : 0.9565
+    Basofil   : 0.9603
+    Limfoblast: 0.9348
+----------------------------------------------------------------------
+Epoch 18: Val Dice Makro ↑ 0.9577. Model disimpan.
+Epoch 19/100 - Training...
+  Current Learning Rate: 9.2e-05
+----------------------------------------------------------------------
+Epoch 19/100 | Waktu: 152.97 dtk
+  Loss (Tr/Val)        : 0.0929 / 0.1014
+  Dice Makro (Tr/Val)  : 0.9725 / 0.9539
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9978
+    Eosinofil : 0.9693
+    Erytrhoblast: 0.9377
+    Limfosit  : 0.9365
+    Monosit   : 0.9204
+    Myeloblast: 0.9782
+    Neutrofil : 0.9571
+    Basofil   : 0.9457
+    Limfoblast: 0.9425
+----------------------------------------------------------------------
+Epoch 20/100 - Training...
+  Current Learning Rate: 9.1e-05
+----------------------------------------------------------------------
+Epoch 20/100 | Waktu: 152.98 dtk
+  Loss (Tr/Val)        : 0.0776 / 0.0828
+  Dice Makro (Tr/Val)  : 0.9736 / 0.9590
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9982
+    Eosinofil : 0.9716
+    Erytrhoblast: 0.9267
+    Limfosit  : 0.9321
+    Monosit   : 0.9612
+    Myeloblast: 0.9820
+    Neutrofil : 0.9552
+    Basofil   : 0.9626
+    Limfoblast: 0.9412
+----------------------------------------------------------------------
+Epoch 20: Val Dice Makro ↑ 0.9590. Model disimpan.
+Epoch 21/100 - Training...
+  Current Learning Rate: 9.1e-05
+----------------------------------------------------------------------
+Epoch 21/100 | Waktu: 153.11 dtk
+  Loss (Tr/Val)        : 0.0674 / 0.0847
+  Dice Makro (Tr/Val)  : 0.9723 / 0.9320
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9979
+    Eosinofil : 0.9654
+    Erytrhoblast: 0.8130
+    Limfosit  : 0.9043
+    Monosit   : 0.9195
+    Myeloblast: 0.9797
+    Neutrofil : 0.9438
+    Basofil   : 0.9251
+    Limfoblast: 0.9391
+----------------------------------------------------------------------
+Epoch 22/100 - Training...
+  Current Learning Rate: 9.0e-05
+----------------------------------------------------------------------
+Epoch 22/100 | Waktu: 153.78 dtk
+  Loss (Tr/Val)        : 0.0603 / 0.0665
+  Dice Makro (Tr/Val)  : 0.9706 / 0.9563
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9982
+    Eosinofil : 0.9675
+    Erytrhoblast: 0.9151
+    Limfosit  : 0.9273
+    Monosit   : 0.9492
+    Myeloblast: 0.9786
+    Neutrofil : 0.9592
+    Basofil   : 0.9699
+    Limfoblast: 0.9419
+----------------------------------------------------------------------
+Epoch 23/100 - Training...
+  Current Learning Rate: 8.9e-05
+----------------------------------------------------------------------
+Epoch 23/100 | Waktu: 157.69 dtk
+  Loss (Tr/Val)        : 0.0502 / 0.0605
+  Dice Makro (Tr/Val)  : 0.9774 / 0.9584
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9982
+    Eosinofil : 0.9555
+    Erytrhoblast: 0.9268
+    Limfosit  : 0.9299
+    Monosit   : 0.9663
+    Myeloblast: 0.9826
+    Neutrofil : 0.9574
+    Basofil   : 0.9650
+    Limfoblast: 0.9437
+----------------------------------------------------------------------
+Epoch 24/100 - Training...
+  Current Learning Rate: 8.8e-05
+----------------------------------------------------------------------
+Epoch 24/100 | Waktu: 156.57 dtk
+  Loss (Tr/Val)        : 0.0435 / 0.0523
+  Dice Makro (Tr/Val)  : 0.9795 / 0.9629
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9983
+    Eosinofil : 0.9759
+    Erytrhoblast: 0.9405
+    Limfosit  : 0.9383
+    Monosit   : 0.9721
+    Myeloblast: 0.9838
+    Neutrofil : 0.9588
+    Basofil   : 0.9594
+    Limfoblast: 0.9386
+----------------------------------------------------------------------
+Epoch 24: Val Dice Makro ↑ 0.9629. Model disimpan.
+Epoch 25/100 - Training...
+  Current Learning Rate: 8.7e-05
+----------------------------------------------------------------------
+Epoch 25/100 | Waktu: 153.77 dtk
+  Loss (Tr/Val)        : 0.0461 / 0.0684
+  Dice Makro (Tr/Val)  : 0.9669 / 0.9442
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9978
+    Eosinofil : 0.9754
+    Erytrhoblast: 0.8911
+    Limfosit  : 0.8937
+    Monosit   : 0.9188
+    Myeloblast: 0.9805
+    Neutrofil : 0.9578
+    Basofil   : 0.9471
+    Limfoblast: 0.9359
+----------------------------------------------------------------------
+Epoch 26/100 - Training...
+  Current Learning Rate: 8.6e-05
+----------------------------------------------------------------------
+Epoch 26/100 | Waktu: 154.07 dtk
+  Loss (Tr/Val)        : 0.0388 / 0.0510
+  Dice Makro (Tr/Val)  : 0.9748 / 0.9585
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9982
+    Eosinofil : 0.9685
+    Erytrhoblast: 0.9398
+    Limfosit  : 0.9122
+    Monosit   : 0.9628
+    Myeloblast: 0.9787
+    Neutrofil : 0.9588
+    Basofil   : 0.9661
+    Limfoblast: 0.9414
+----------------------------------------------------------------------
+Epoch 27/100 - Training...
+  Current Learning Rate: 8.4e-05
+----------------------------------------------------------------------
+Epoch 27/100 | Waktu: 154.37 dtk
+  Loss (Tr/Val)        : 0.0328 / 0.0430
+  Dice Makro (Tr/Val)  : 0.9792 / 0.9624
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9984
+    Eosinofil : 0.9749
+    Erytrhoblast: 0.9438
+    Limfosit  : 0.9261
+    Monosit   : 0.9673
+    Myeloblast: 0.9802
+    Neutrofil : 0.9563
+    Basofil   : 0.9679
+    Limfoblast: 0.9466
+----------------------------------------------------------------------
+Epoch 28/100 - Training...
+  Current Learning Rate: 8.3e-05
+----------------------------------------------------------------------
+Epoch 28/100 | Waktu: 152.90 dtk
+  Loss (Tr/Val)        : 0.0303 / 0.0434
+  Dice Makro (Tr/Val)  : 0.9797 / 0.9598
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9755
+    Erytrhoblast: 0.9184
+    Limfosit  : 0.9190
+    Monosit   : 0.9664
+    Myeloblast: 0.9827
+    Neutrofil : 0.9554
+    Basofil   : 0.9739
+    Limfoblast: 0.9481
+----------------------------------------------------------------------
+Epoch 29/100 - Training...
+  Current Learning Rate: 8.2e-05
+----------------------------------------------------------------------
+Epoch 29/100 | Waktu: 153.05 dtk
+  Loss (Tr/Val)        : 0.0274 / 0.0413
+  Dice Makro (Tr/Val)  : 0.9811 / 0.9612
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9984
+    Eosinofil : 0.9760
+    Erytrhoblast: 0.9412
+    Limfosit  : 0.9258
+    Monosit   : 0.9715
+    Myeloblast: 0.9831
+    Neutrofil : 0.9611
+    Basofil   : 0.9504
+    Limfoblast: 0.9429
+----------------------------------------------------------------------
+Epoch 30/100 - Training...
+  Current Learning Rate: 8.1e-05
+----------------------------------------------------------------------
+Epoch 30/100 | Waktu: 153.34 dtk
+  Loss (Tr/Val)        : 0.0245 / 0.0391
+  Dice Makro (Tr/Val)  : 0.9826 / 0.9628
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9609
+    Erytrhoblast: 0.9395
+    Limfosit  : 0.9284
+    Monosit   : 0.9685
+    Myeloblast: 0.9840
+    Neutrofil : 0.9608
+    Basofil   : 0.9775
+    Limfoblast: 0.9467
+----------------------------------------------------------------------
+Epoch 31/100 - Training...
+  Current Learning Rate: 8.0e-05
+----------------------------------------------------------------------
+Epoch 31/100 | Waktu: 153.21 dtk
+  Loss (Tr/Val)        : 0.0228 / 0.0346
+  Dice Makro (Tr/Val)  : 0.9831 / 0.9669
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9771
+    Erytrhoblast: 0.9438
+    Limfosit  : 0.9336
+    Monosit   : 0.9742
+    Myeloblast: 0.9840
+    Neutrofil : 0.9648
+    Basofil   : 0.9781
+    Limfoblast: 0.9476
+----------------------------------------------------------------------
+Epoch 31: Val Dice Makro ↑ 0.9669. Model disimpan.
+Epoch 32/100 - Training...
+  Current Learning Rate: 7.8e-05
+----------------------------------------------------------------------
+Epoch 32/100 | Waktu: 153.11 dtk
+  Loss (Tr/Val)        : 0.0213 / 0.0338
+  Dice Makro (Tr/Val)  : 0.9834 / 0.9662
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9754
+    Erytrhoblast: 0.9461
+    Limfosit  : 0.9321
+    Monosit   : 0.9689
+    Myeloblast: 0.9840
+    Neutrofil : 0.9655
+    Basofil   : 0.9765
+    Limfoblast: 0.9490
+----------------------------------------------------------------------
+Epoch 33/100 - Training...
+  Current Learning Rate: 7.7e-05
+----------------------------------------------------------------------
+Epoch 33/100 | Waktu: 153.68 dtk
+  Loss (Tr/Val)        : 0.0200 / 0.0320
+  Dice Makro (Tr/Val)  : 0.9838 / 0.9672
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9768
+    Erytrhoblast: 0.9469
+    Limfosit  : 0.9347
+    Monosit   : 0.9753
+    Myeloblast: 0.9829
+    Neutrofil : 0.9683
+    Basofil   : 0.9716
+    Limfoblast: 0.9492
+----------------------------------------------------------------------
+Epoch 33: Val Dice Makro ↑ 0.9672. Model disimpan.
+Epoch 34/100 - Training...
+  Current Learning Rate: 7.6e-05
+----------------------------------------------------------------------
+Epoch 34/100 | Waktu: 152.78 dtk
+  Loss (Tr/Val)        : 0.0189 / 0.0340
+  Dice Makro (Tr/Val)  : 0.9841 / 0.9647
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9776
+    Erytrhoblast: 0.9476
+    Limfosit  : 0.9248
+    Monosit   : 0.9706
+    Myeloblast: 0.9835
+    Neutrofil : 0.9624
+    Basofil   : 0.9744
+    Limfoblast: 0.9425
+----------------------------------------------------------------------
+Epoch 35/100 - Training...
+  Current Learning Rate: 7.4e-05
+----------------------------------------------------------------------
+Epoch 35/100 | Waktu: 152.99 dtk
+  Loss (Tr/Val)        : 0.0189 / 0.0367
+  Dice Makro (Tr/Val)  : 0.9830 / 0.9605
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9984
+    Eosinofil : 0.9541
+    Erytrhoblast: 0.9157
+    Limfosit  : 0.9295
+    Monosit   : 0.9724
+    Myeloblast: 0.9829
+    Neutrofil : 0.9650
+    Basofil   : 0.9787
+    Limfoblast: 0.9482
+----------------------------------------------------------------------
+Epoch 36/100 - Training...
+  Current Learning Rate: 7.3e-05
+----------------------------------------------------------------------
+Epoch 36/100 | Waktu: 153.56 dtk
+  Loss (Tr/Val)        : 0.0184 / 0.0330
+  Dice Makro (Tr/Val)  : 0.9832 / 0.9631
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9984
+    Eosinofil : 0.9572
+    Erytrhoblast: 0.9411
+    Limfosit  : 0.9367
+    Monosit   : 0.9736
+    Myeloblast: 0.9801
+    Neutrofil : 0.9676
+    Basofil   : 0.9622
+    Limfoblast: 0.9508
+----------------------------------------------------------------------
+Epoch 37/100 - Training...
+  Current Learning Rate: 7.2e-05
+----------------------------------------------------------------------
+Epoch 37/100 | Waktu: 154.05 dtk
+  Loss (Tr/Val)        : 0.0175 / 0.0363
+  Dice Makro (Tr/Val)  : 0.9836 / 0.9625
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9983
+    Eosinofil : 0.9740
+    Erytrhoblast: 0.9228
+    Limfosit  : 0.9354
+    Monosit   : 0.9515
+    Myeloblast: 0.9841
+    Neutrofil : 0.9693
+    Basofil   : 0.9788
+    Limfoblast: 0.9483
+----------------------------------------------------------------------
+Epoch 38/100 - Training...
+  Current Learning Rate: 7.0e-05
+----------------------------------------------------------------------
+Epoch 38/100 | Waktu: 153.84 dtk
+  Loss (Tr/Val)        : 0.0167 / 0.0375
+  Dice Makro (Tr/Val)  : 0.9841 / 0.9610
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9983
+    Eosinofil : 0.9678
+    Erytrhoblast: 0.9270
+    Limfosit  : 0.9339
+    Monosit   : 0.9589
+    Myeloblast: 0.9841
+    Neutrofil : 0.9665
+    Basofil   : 0.9663
+    Limfoblast: 0.9466
+----------------------------------------------------------------------
+Epoch 39/100 - Training...
+  Current Learning Rate: 6.9e-05
+----------------------------------------------------------------------
+Epoch 39/100 | Waktu: 152.74 dtk
+  Loss (Tr/Val)        : 0.0156 / 0.0320
+  Dice Makro (Tr/Val)  : 0.9848 / 0.9666
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9752
+    Erytrhoblast: 0.9366
+    Limfosit  : 0.9447
+    Monosit   : 0.9727
+    Myeloblast: 0.9841
+    Neutrofil : 0.9691
+    Basofil   : 0.9678
+    Limfoblast: 0.9502
+----------------------------------------------------------------------
+Epoch 40/100 - Training...
+  Current Learning Rate: 6.7e-05
+----------------------------------------------------------------------
+Epoch 40/100 | Waktu: 155.10 dtk
+  Loss (Tr/Val)        : 0.0156 / 0.0305
+  Dice Makro (Tr/Val)  : 0.9843 / 0.9667
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9730
+    Erytrhoblast: 0.9422
+    Limfosit  : 0.9394
+    Monosit   : 0.9730
+    Myeloblast: 0.9834
+    Neutrofil : 0.9671
+    Basofil   : 0.9745
+    Limfoblast: 0.9490
+----------------------------------------------------------------------
+Epoch 41/100 - Training...
+  Current Learning Rate: 6.6e-05
+----------------------------------------------------------------------
+Epoch 41/100 | Waktu: 157.63 dtk
+  Loss (Tr/Val)        : 0.0144 / 0.0286
+  Dice Makro (Tr/Val)  : 0.9852 / 0.9676
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9743
+    Erytrhoblast: 0.9441
+    Limfosit  : 0.9391
+    Monosit   : 0.9757
+    Myeloblast: 0.9826
+    Neutrofil : 0.9657
+    Basofil   : 0.9800
+    Limfoblast: 0.9479
+----------------------------------------------------------------------
+Epoch 41: Val Dice Makro ↑ 0.9676. Model disimpan.
+Epoch 42/100 - Training...
+  Current Learning Rate: 6.4e-05
+----------------------------------------------------------------------
+Epoch 42/100 | Waktu: 157.44 dtk
+  Loss (Tr/Val)        : 0.0143 / 0.0279
+  Dice Makro (Tr/Val)  : 0.9850 / 0.9680
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9722
+    Erytrhoblast: 0.9455
+    Limfosit  : 0.9464
+    Monosit   : 0.9723
+    Myeloblast: 0.9830
+    Neutrofil : 0.9665
+    Basofil   : 0.9763
+    Limfoblast: 0.9508
+----------------------------------------------------------------------
+Epoch 42: Val Dice Makro ↑ 0.9680. Model disimpan.
+Epoch 43/100 - Training...
+  Current Learning Rate: 6.3e-05
+----------------------------------------------------------------------
+Epoch 43/100 | Waktu: 157.06 dtk
+  Loss (Tr/Val)        : 0.0139 / 0.0279
+  Dice Makro (Tr/Val)  : 0.9851 / 0.9677
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9733
+    Erytrhoblast: 0.9431
+    Limfosit  : 0.9430
+    Monosit   : 0.9733
+    Myeloblast: 0.9853
+    Neutrofil : 0.9679
+    Basofil   : 0.9777
+    Limfoblast: 0.9475
+----------------------------------------------------------------------
+Epoch 44/100 - Training...
+  Current Learning Rate: 6.1e-05
+----------------------------------------------------------------------
+Epoch 44/100 | Waktu: 154.59 dtk
+  Loss (Tr/Val)        : 0.0133 / 0.0274
+  Dice Makro (Tr/Val)  : 0.9859 / 0.9683
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9716
+    Erytrhoblast: 0.9450
+    Limfosit  : 0.9475
+    Monosit   : 0.9741
+    Myeloblast: 0.9851
+    Neutrofil : 0.9600
+    Basofil   : 0.9806
+    Limfoblast: 0.9523
+----------------------------------------------------------------------
+Epoch 44: Val Dice Makro ↑ 0.9683. Model disimpan.
+Epoch 45/100 - Training...
+  Current Learning Rate: 6.0e-05
+----------------------------------------------------------------------
+Epoch 45/100 | Waktu: 152.93 dtk
+  Loss (Tr/Val)        : 0.0142 / 0.0317
+  Dice Makro (Tr/Val)  : 0.9847 / 0.9624
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9984
+    Eosinofil : 0.9712
+    Erytrhoblast: 0.9347
+    Limfosit  : 0.9503
+    Monosit   : 0.9661
+    Myeloblast: 0.9847
+    Neutrofil : 0.9592
+    Basofil   : 0.9497
+    Limfoblast: 0.9470
+----------------------------------------------------------------------
+Epoch 46/100 - Training...
+  Current Learning Rate: 5.8e-05
+----------------------------------------------------------------------
+Epoch 46/100 | Waktu: 154.06 dtk
+  Loss (Tr/Val)        : 0.0156 / 0.0322
+  Dice Makro (Tr/Val)  : 0.9823 / 0.9636
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9719
+    Erytrhoblast: 0.9348
+    Limfosit  : 0.9365
+    Monosit   : 0.9683
+    Myeloblast: 0.9848
+    Neutrofil : 0.9650
+    Basofil   : 0.9671
+    Limfoblast: 0.9453
+----------------------------------------------------------------------
+Epoch 47/100 - Training...
+  Current Learning Rate: 5.7e-05
+----------------------------------------------------------------------
+Epoch 47/100 | Waktu: 153.60 dtk
+  Loss (Tr/Val)        : 0.0133 / 0.0299
+  Dice Makro (Tr/Val)  : 0.9851 / 0.9658
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9735
+    Erytrhoblast: 0.9433
+    Limfosit  : 0.9320
+    Monosit   : 0.9695
+    Myeloblast: 0.9848
+    Neutrofil : 0.9684
+    Basofil   : 0.9723
+    Limfoblast: 0.9497
+----------------------------------------------------------------------
+Epoch 48/100 - Training...
+  Current Learning Rate: 5.5e-05
+----------------------------------------------------------------------
+Epoch 48/100 | Waktu: 153.98 dtk
+  Loss (Tr/Val)        : 0.0138 / 0.0285
+  Dice Makro (Tr/Val)  : 0.9844 / 0.9667
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9746
+    Erytrhoblast: 0.9484
+    Limfosit  : 0.9288
+    Monosit   : 0.9719
+    Myeloblast: 0.9844
+    Neutrofil : 0.9670
+    Basofil   : 0.9785
+    Limfoblast: 0.9479
+----------------------------------------------------------------------
+Epoch 49/100 - Training...
+  Current Learning Rate: 5.4e-05
+----------------------------------------------------------------------
+Epoch 49/100 | Waktu: 154.43 dtk
+  Loss (Tr/Val)        : 0.0119 / 0.0320
+  Dice Makro (Tr/Val)  : 0.9865 / 0.9621
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9984
+    Eosinofil : 0.9737
+    Erytrhoblast: 0.9298
+    Limfosit  : 0.9254
+    Monosit   : 0.9646
+    Myeloblast: 0.9817
+    Neutrofil : 0.9670
+    Basofil   : 0.9672
+    Limfoblast: 0.9509
+----------------------------------------------------------------------
+Epoch 50/100 - Training...
+  Current Learning Rate: 5.2e-05
+----------------------------------------------------------------------
+Epoch 50/100 | Waktu: 156.68 dtk
+  Loss (Tr/Val)        : 0.0117 / 0.0273
+  Dice Makro (Tr/Val)  : 0.9864 / 0.9678
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9770
+    Erytrhoblast: 0.9513
+    Limfosit  : 0.9416
+    Monosit   : 0.9660
+    Myeloblast: 0.9843
+    Neutrofil : 0.9614
+    Basofil   : 0.9788
+    Limfoblast: 0.9509
+----------------------------------------------------------------------
+Epoch 51/100 - Training...
+  Current Learning Rate: 5.1e-05
+----------------------------------------------------------------------
+Epoch 51/100 | Waktu: 158.35 dtk
+  Loss (Tr/Val)        : 0.0116 / 0.0287
+  Dice Makro (Tr/Val)  : 0.9867 / 0.9653
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9759
+    Erytrhoblast: 0.9481
+    Limfosit  : 0.9440
+    Monosit   : 0.9656
+    Myeloblast: 0.9810
+    Neutrofil : 0.9646
+    Basofil   : 0.9622
+    Limfoblast: 0.9480
+----------------------------------------------------------------------
+Epoch 52/100 - Training...
+  Current Learning Rate: 4.9e-05
+----------------------------------------------------------------------
+Epoch 52/100 | Waktu: 158.87 dtk
+  Loss (Tr/Val)        : 0.0114 / 0.0257
+  Dice Makro (Tr/Val)  : 0.9867 / 0.9694
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9764
+    Erytrhoblast: 0.9495
+    Limfosit  : 0.9462
+    Monosit   : 0.9707
+    Myeloblast: 0.9839
+    Neutrofil : 0.9692
+    Basofil   : 0.9784
+    Limfoblast: 0.9514
+----------------------------------------------------------------------
+Epoch 52: Val Dice Makro ↑ 0.9694. Model disimpan.
+Epoch 53/100 - Training...
+  Current Learning Rate: 4.7e-05
+----------------------------------------------------------------------
+Epoch 53/100 | Waktu: 157.72 dtk
+  Loss (Tr/Val)        : 0.0112 / 0.0270
+  Dice Makro (Tr/Val)  : 0.9870 / 0.9678
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9776
+    Erytrhoblast: 0.9460
+    Limfosit  : 0.9453
+    Monosit   : 0.9691
+    Myeloblast: 0.9776
+    Neutrofil : 0.9691
+    Basofil   : 0.9737
+    Limfoblast: 0.9530
+----------------------------------------------------------------------
+Epoch 54/100 - Training...
+  Current Learning Rate: 4.6e-05
+----------------------------------------------------------------------
+Epoch 54/100 | Waktu: 153.62 dtk
+  Loss (Tr/Val)        : 0.0107 / 0.0412
+  Dice Makro (Tr/Val)  : 0.9873 / 0.9561
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9981
+    Eosinofil : 0.9773
+    Erytrhoblast: 0.8918
+    Limfosit  : 0.9301
+    Monosit   : 0.9560
+    Myeloblast: 0.9717
+    Neutrofil : 0.9690
+    Basofil   : 0.9631
+    Limfoblast: 0.9481
+----------------------------------------------------------------------
+Epoch 55/100 - Training...
+  Current Learning Rate: 4.4e-05
+----------------------------------------------------------------------
+Epoch 55/100 | Waktu: 154.03 dtk
+  Loss (Tr/Val)        : 0.0104 / 0.0259
+  Dice Makro (Tr/Val)  : 0.9874 / 0.9696
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9779
+    Erytrhoblast: 0.9455
+    Limfosit  : 0.9445
+    Monosit   : 0.9741
+    Myeloblast: 0.9844
+    Neutrofil : 0.9709
+    Basofil   : 0.9777
+    Limfoblast: 0.9527
+----------------------------------------------------------------------
+Epoch 55: Val Dice Makro ↑ 0.9696. Model disimpan.
+Epoch 56/100 - Training...
+  Current Learning Rate: 4.3e-05
+----------------------------------------------------------------------
+Epoch 56/100 | Waktu: 154.49 dtk
+  Loss (Tr/Val)        : 0.0104 / 0.0263
+  Dice Makro (Tr/Val)  : 0.9875 / 0.9691
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9774
+    Erytrhoblast: 0.9466
+    Limfosit  : 0.9458
+    Monosit   : 0.9740
+    Myeloblast: 0.9770
+    Neutrofil : 0.9709
+    Basofil   : 0.9787
+    Limfoblast: 0.9525
+----------------------------------------------------------------------
+Epoch 57/100 - Training...
+  Current Learning Rate: 4.1e-05
+----------------------------------------------------------------------
+Epoch 57/100 | Waktu: 152.93 dtk
+  Loss (Tr/Val)        : 0.0100 / 0.0254
+  Dice Makro (Tr/Val)  : 0.9877 / 0.9699
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9771
+    Erytrhoblast: 0.9483
+    Limfosit  : 0.9472
+    Monosit   : 0.9747
+    Myeloblast: 0.9814
+    Neutrofil : 0.9714
+    Basofil   : 0.9789
+    Limfoblast: 0.9516
+----------------------------------------------------------------------
+Epoch 57: Val Dice Makro ↑ 0.9699. Model disimpan.
+Epoch 58/100 - Training...
+  Current Learning Rate: 4.0e-05
+----------------------------------------------------------------------
+Epoch 58/100 | Waktu: 153.23 dtk
+  Loss (Tr/Val)        : 0.0101 / 0.0328
+  Dice Makro (Tr/Val)  : 0.9877 / 0.9603
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9981
+    Eosinofil : 0.9714
+    Erytrhoblast: 0.9398
+    Limfosit  : 0.9413
+    Monosit   : 0.9427
+    Myeloblast: 0.9704
+    Neutrofil : 0.9684
+    Basofil   : 0.9604
+    Limfoblast: 0.9502
+----------------------------------------------------------------------
+Epoch 59/100 - Training...
+  Current Learning Rate: 3.8e-05
+----------------------------------------------------------------------
+Epoch 59/100 | Waktu: 152.83 dtk
+  Loss (Tr/Val)        : 0.0099 / 0.0249
+  Dice Makro (Tr/Val)  : 0.9878 / 0.9701
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9764
+    Erytrhoblast: 0.9484
+    Limfosit  : 0.9491
+    Monosit   : 0.9733
+    Myeloblast: 0.9826
+    Neutrofil : 0.9710
+    Basofil   : 0.9787
+    Limfoblast: 0.9531
+----------------------------------------------------------------------
+Epoch 59: Val Dice Makro ↑ 0.9701. Model disimpan.
+Epoch 60/100 - Training...
+  Current Learning Rate: 3.7e-05
+----------------------------------------------------------------------
+Epoch 60/100 | Waktu: 153.11 dtk
+  Loss (Tr/Val)        : 0.0098 / 0.0246
+  Dice Makro (Tr/Val)  : 0.9879 / 0.9702
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9775
+    Erytrhoblast: 0.9468
+    Limfosit  : 0.9479
+    Monosit   : 0.9757
+    Myeloblast: 0.9811
+    Neutrofil : 0.9713
+    Basofil   : 0.9788
+    Limfoblast: 0.9536
+----------------------------------------------------------------------
+Epoch 60: Val Dice Makro ↑ 0.9702. Model disimpan.
+Epoch 61/100 - Training...
+  Current Learning Rate: 3.5e-05
+----------------------------------------------------------------------
+Epoch 61/100 | Waktu: 152.82 dtk
+  Loss (Tr/Val)        : 0.0096 / 0.0256
+  Dice Makro (Tr/Val)  : 0.9880 / 0.9692
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9773
+    Erytrhoblast: 0.9452
+    Limfosit  : 0.9464
+    Monosit   : 0.9716
+    Myeloblast: 0.9836
+    Neutrofil : 0.9700
+    Basofil   : 0.9783
+    Limfoblast: 0.9516
+----------------------------------------------------------------------
+Epoch 62/100 - Training...
+  Current Learning Rate: 3.4e-05
+----------------------------------------------------------------------
+Epoch 62/100 | Waktu: 152.78 dtk
+  Loss (Tr/Val)        : 0.0096 / 0.0250
+  Dice Makro (Tr/Val)  : 0.9881 / 0.9702
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9765
+    Erytrhoblast: 0.9451
+    Limfosit  : 0.9489
+    Monosit   : 0.9762
+    Myeloblast: 0.9843
+    Neutrofil : 0.9706
+    Basofil   : 0.9791
+    Limfoblast: 0.9523
+----------------------------------------------------------------------
+Epoch 62: Val Dice Makro ↑ 0.9702. Model disimpan.
+Epoch 63/100 - Training...
+  Current Learning Rate: 3.2e-05
+----------------------------------------------------------------------
+Epoch 63/100 | Waktu: 153.54 dtk
+  Loss (Tr/Val)        : 0.0094 / 0.0257
+  Dice Makro (Tr/Val)  : 0.9882 / 0.9682
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9771
+    Erytrhoblast: 0.9513
+    Limfosit  : 0.9499
+    Monosit   : 0.9671
+    Myeloblast: 0.9815
+    Neutrofil : 0.9725
+    Basofil   : 0.9640
+    Limfoblast: 0.9519
+----------------------------------------------------------------------
+Epoch 64/100 - Training...
+  Current Learning Rate: 3.1e-05
+----------------------------------------------------------------------
+Epoch 64/100 | Waktu: 153.31 dtk
+  Loss (Tr/Val)        : 0.0093 / 0.0245
+  Dice Makro (Tr/Val)  : 0.9883 / 0.9706
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9788
+    Erytrhoblast: 0.9462
+    Limfosit  : 0.9480
+    Monosit   : 0.9760
+    Myeloblast: 0.9837
+    Neutrofil : 0.9707
+    Basofil   : 0.9798
+    Limfoblast: 0.9532
+----------------------------------------------------------------------
+Epoch 64: Val Dice Makro ↑ 0.9706. Model disimpan.
+Epoch 65/100 - Training...
+  Current Learning Rate: 2.9e-05
+----------------------------------------------------------------------
+Epoch 65/100 | Waktu: 153.33 dtk
+  Loss (Tr/Val)        : 0.0094 / 0.0251
+  Dice Makro (Tr/Val)  : 0.9883 / 0.9695
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9764
+    Erytrhoblast: 0.9494
+    Limfosit  : 0.9492
+    Monosit   : 0.9742
+    Myeloblast: 0.9840
+    Neutrofil : 0.9684
+    Basofil   : 0.9787
+    Limfoblast: 0.9469
+----------------------------------------------------------------------
+Epoch 66/100 - Training...
+  Current Learning Rate: 2.8e-05
+----------------------------------------------------------------------
+Epoch 66/100 | Waktu: 153.56 dtk
+  Loss (Tr/Val)        : 0.0092 / 0.0244
+  Dice Makro (Tr/Val)  : 0.9884 / 0.9710
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9785
+    Erytrhoblast: 0.9466
+    Limfosit  : 0.9514
+    Monosit   : 0.9762
+    Myeloblast: 0.9849
+    Neutrofil : 0.9704
+    Basofil   : 0.9792
+    Limfoblast: 0.9528
+----------------------------------------------------------------------
+Epoch 66: Val Dice Makro ↑ 0.9710. Model disimpan.
+Epoch 67/100 - Training...
+  Current Learning Rate: 2.7e-05
+----------------------------------------------------------------------
+Epoch 67/100 | Waktu: 152.91 dtk
+  Loss (Tr/Val)        : 0.0089 / 0.0250
+  Dice Makro (Tr/Val)  : 0.9887 / 0.9698
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9782
+    Erytrhoblast: 0.9474
+    Limfosit  : 0.9499
+    Monosit   : 0.9755
+    Myeloblast: 0.9827
+    Neutrofil : 0.9708
+    Basofil   : 0.9733
+    Limfoblast: 0.9517
+----------------------------------------------------------------------
+Epoch 68/100 - Training...
+  Current Learning Rate: 2.5e-05
+----------------------------------------------------------------------
+Epoch 68/100 | Waktu: 154.55 dtk
+  Loss (Tr/Val)        : 0.0087 / 0.0244
+  Dice Makro (Tr/Val)  : 0.9888 / 0.9708
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9781
+    Erytrhoblast: 0.9466
+    Limfosit  : 0.9475
+    Monosit   : 0.9766
+    Myeloblast: 0.9855
+    Neutrofil : 0.9705
+    Basofil   : 0.9794
+    Limfoblast: 0.9541
+----------------------------------------------------------------------
+Epoch 69/100 - Training...
+  Current Learning Rate: 2.4e-05
+----------------------------------------------------------------------
+Epoch 69/100 | Waktu: 154.72 dtk
+  Loss (Tr/Val)        : 0.0089 / 0.0251
+  Dice Makro (Tr/Val)  : 0.9888 / 0.9698
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9765
+    Erytrhoblast: 0.9462
+    Limfosit  : 0.9434
+    Monosit   : 0.9742
+    Myeloblast: 0.9851
+    Neutrofil : 0.9696
+    Basofil   : 0.9800
+    Limfoblast: 0.9540
+----------------------------------------------------------------------
+Epoch 70/100 - Training...
+  Current Learning Rate: 2.3e-05
+----------------------------------------------------------------------
+Epoch 70/100 | Waktu: 153.51 dtk
+  Loss (Tr/Val)        : 0.0088 / 0.0257
+  Dice Makro (Tr/Val)  : 0.9888 / 0.9695
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9773
+    Erytrhoblast: 0.9464
+    Limfosit  : 0.9436
+    Monosit   : 0.9722
+    Myeloblast: 0.9853
+    Neutrofil : 0.9686
+    Basofil   : 0.9803
+    Limfoblast: 0.9527
+----------------------------------------------------------------------
+Epoch 71/100 - Training...
+  Current Learning Rate: 2.1e-05
+----------------------------------------------------------------------
+Epoch 71/100 | Waktu: 153.81 dtk
+  Loss (Tr/Val)        : 0.0087 / 0.0239
+  Dice Makro (Tr/Val)  : 0.9890 / 0.9712
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9775
+    Erytrhoblast: 0.9473
+    Limfosit  : 0.9508
+    Monosit   : 0.9759
+    Myeloblast: 0.9853
+    Neutrofil : 0.9713
+    Basofil   : 0.9802
+    Limfoblast: 0.9540
+----------------------------------------------------------------------
+Epoch 71: Val Dice Makro ↑ 0.9712. Model disimpan.
+Epoch 72/100 - Training...
+  Current Learning Rate: 2.0e-05
+----------------------------------------------------------------------
+Epoch 72/100 | Waktu: 153.92 dtk
+  Loss (Tr/Val)        : 0.0084 / 0.0238
+  Dice Makro (Tr/Val)  : 0.9891 / 0.9710
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9768
+    Erytrhoblast: 0.9515
+    Limfosit  : 0.9518
+    Monosit   : 0.9754
+    Myeloblast: 0.9847
+    Neutrofil : 0.9721
+    Basofil   : 0.9740
+    Limfoblast: 0.9542
+----------------------------------------------------------------------
+Epoch 73/100 - Training...
+  Current Learning Rate: 1.9e-05
+----------------------------------------------------------------------
+Epoch 73/100 | Waktu: 153.58 dtk
+  Loss (Tr/Val)        : 0.0084 / 0.0263
+  Dice Makro (Tr/Val)  : 0.9891 / 0.9679
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9772
+    Erytrhoblast: 0.9428
+    Limfosit  : 0.9538
+    Monosit   : 0.9738
+    Myeloblast: 0.9850
+    Neutrofil : 0.9703
+    Basofil   : 0.9562
+    Limfoblast: 0.9535
+----------------------------------------------------------------------
+Epoch 74/100 - Training...
+  Current Learning Rate: 1.8e-05
+----------------------------------------------------------------------
+Epoch 74/100 | Waktu: 153.00 dtk
+  Loss (Tr/Val)        : 0.0084 / 0.0243
+  Dice Makro (Tr/Val)  : 0.9893 / 0.9708
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9773
+    Erytrhoblast: 0.9460
+    Limfosit  : 0.9518
+    Monosit   : 0.9769
+    Myeloblast: 0.9830
+    Neutrofil : 0.9712
+    Basofil   : 0.9782
+    Limfoblast: 0.9539
+----------------------------------------------------------------------
+Epoch 75/100 - Training...
+  Current Learning Rate: 1.7e-05
+----------------------------------------------------------------------
+Epoch 75/100 | Waktu: 152.39 dtk
+  Loss (Tr/Val)        : 0.0083 / 0.0250
+  Dice Makro (Tr/Val)  : 0.9893 / 0.9700
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9774
+    Erytrhoblast: 0.9469
+    Limfosit  : 0.9543
+    Monosit   : 0.9682
+    Myeloblast: 0.9802
+    Neutrofil : 0.9719
+    Basofil   : 0.9783
+    Limfoblast: 0.9539
+----------------------------------------------------------------------
+Epoch 76/100 - Training...
+  Current Learning Rate: 1.5e-05
+----------------------------------------------------------------------
+Epoch 76/100 | Waktu: 152.82 dtk
+  Loss (Tr/Val)        : 0.0082 / 0.0239
+  Dice Makro (Tr/Val)  : 0.9894 / 0.9716
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9764
+    Erytrhoblast: 0.9510
+    Limfosit  : 0.9479
+    Monosit   : 0.9773
+    Myeloblast: 0.9856
+    Neutrofil : 0.9746
+    Basofil   : 0.9802
+    Limfoblast: 0.9528
+----------------------------------------------------------------------
+Epoch 76: Val Dice Makro ↑ 0.9716. Model disimpan.
+Epoch 77/100 - Training...
+  Current Learning Rate: 1.4e-05
+----------------------------------------------------------------------
+Epoch 77/100 | Waktu: 153.92 dtk
+  Loss (Tr/Val)        : 0.0082 / 0.0240
+  Dice Makro (Tr/Val)  : 0.9894 / 0.9715
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9773
+    Erytrhoblast: 0.9500
+    Limfosit  : 0.9497
+    Monosit   : 0.9755
+    Myeloblast: 0.9856
+    Neutrofil : 0.9737
+    Basofil   : 0.9787
+    Limfoblast: 0.9541
+----------------------------------------------------------------------
+Epoch 78/100 - Training...
+  Current Learning Rate: 1.3e-05
+----------------------------------------------------------------------
+Epoch 78/100 | Waktu: 153.23 dtk
+  Loss (Tr/Val)        : 0.0083 / 0.0306
+  Dice Makro (Tr/Val)  : 0.9892 / 0.9636
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9982
+    Eosinofil : 0.9717
+    Erytrhoblast: 0.9424
+    Limfosit  : 0.9491
+    Monosit   : 0.9527
+    Myeloblast: 0.9688
+    Neutrofil : 0.9716
+    Basofil   : 0.9679
+    Limfoblast: 0.9498
+----------------------------------------------------------------------
+Epoch 79/100 - Training...
+  Current Learning Rate: 1.2e-05
+----------------------------------------------------------------------
+Epoch 79/100 | Waktu: 152.32 dtk
+  Loss (Tr/Val)        : 0.0081 / 0.0248
+  Dice Makro (Tr/Val)  : 0.9895 / 0.9705
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9743
+    Erytrhoblast: 0.9497
+    Limfosit  : 0.9462
+    Monosit   : 0.9744
+    Myeloblast: 0.9854
+    Neutrofil : 0.9726
+    Basofil   : 0.9798
+    Limfoblast: 0.9529
+----------------------------------------------------------------------
+Epoch 80/100 - Training...
+  Current Learning Rate: 1.1e-05
+----------------------------------------------------------------------
+Epoch 80/100 | Waktu: 154.21 dtk
+  Loss (Tr/Val)        : 0.0082 / 0.0294
+  Dice Makro (Tr/Val)  : 0.9894 / 0.9662
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9985
+    Eosinofil : 0.9763
+    Erytrhoblast: 0.9224
+    Limfosit  : 0.9460
+    Monosit   : 0.9655
+    Myeloblast: 0.9832
+    Neutrofil : 0.9726
+    Basofil   : 0.9789
+    Limfoblast: 0.9523
+----------------------------------------------------------------------
+Epoch 81/100 - Training...
+  Current Learning Rate: 1.0e-05
+----------------------------------------------------------------------
+Epoch 81/100 | Waktu: 153.21 dtk
+  Loss (Tr/Val)        : 0.0081 / 0.0247
+  Dice Makro (Tr/Val)  : 0.9895 / 0.9706
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9759
+    Erytrhoblast: 0.9467
+    Limfosit  : 0.9468
+    Monosit   : 0.9767
+    Myeloblast: 0.9846
+    Neutrofil : 0.9731
+    Basofil   : 0.9798
+    Limfoblast: 0.9534
+----------------------------------------------------------------------
+Epoch 82/100 - Training...
+  Current Learning Rate: 9.6e-06
+----------------------------------------------------------------------
+Epoch 82/100 | Waktu: 152.92 dtk
+  Loss (Tr/Val)        : 0.0080 / 0.0249
+  Dice Makro (Tr/Val)  : 0.9896 / 0.9705
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9763
+    Erytrhoblast: 0.9468
+    Limfosit  : 0.9492
+    Monosit   : 0.9752
+    Myeloblast: 0.9856
+    Neutrofil : 0.9705
+    Basofil   : 0.9788
+    Limfoblast: 0.9535
+----------------------------------------------------------------------
+Epoch 83/100 - Training...
+  Current Learning Rate: 8.7e-06
+----------------------------------------------------------------------
+Epoch 83/100 | Waktu: 153.47 dtk
+  Loss (Tr/Val)        : 0.0080 / 0.0245
+  Dice Makro (Tr/Val)  : 0.9896 / 0.9708
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9759
+    Erytrhoblast: 0.9475
+    Limfosit  : 0.9482
+    Monosit   : 0.9766
+    Myeloblast: 0.9856
+    Neutrofil : 0.9724
+    Basofil   : 0.9797
+    Limfoblast: 0.9528
+----------------------------------------------------------------------
+Epoch 84/100 - Training...
+  Current Learning Rate: 7.9e-06
+----------------------------------------------------------------------
+Epoch 84/100 | Waktu: 152.40 dtk
+  Loss (Tr/Val)        : 0.0079 / 0.0248
+  Dice Makro (Tr/Val)  : 0.9897 / 0.9704
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9760
+    Erytrhoblast: 0.9477
+    Limfosit  : 0.9448
+    Monosit   : 0.9745
+    Myeloblast: 0.9856
+    Neutrofil : 0.9727
+    Basofil   : 0.9797
+    Limfoblast: 0.9537
+----------------------------------------------------------------------
+Epoch 85/100 - Training...
+  Current Learning Rate: 7.1e-06
+----------------------------------------------------------------------
+Epoch 85/100 | Waktu: 152.22 dtk
+  Loss (Tr/Val)        : 0.0078 / 0.0242
+  Dice Makro (Tr/Val)  : 0.9897 / 0.9712
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9765
+    Erytrhoblast: 0.9472
+    Limfosit  : 0.9497
+    Monosit   : 0.9767
+    Myeloblast: 0.9855
+    Neutrofil : 0.9725
+    Basofil   : 0.9797
+    Limfoblast: 0.9538
+----------------------------------------------------------------------
+Epoch 86/100 - Training...
+  Current Learning Rate: 6.4e-06
+----------------------------------------------------------------------
+Epoch 86/100 | Waktu: 153.50 dtk
+  Loss (Tr/Val)        : 0.0078 / 0.0244
+  Dice Makro (Tr/Val)  : 0.9898 / 0.9707
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9764
+    Erytrhoblast: 0.9478
+    Limfosit  : 0.9457
+    Monosit   : 0.9757
+    Myeloblast: 0.9855
+    Neutrofil : 0.9731
+    Basofil   : 0.9800
+    Limfoblast: 0.9530
+----------------------------------------------------------------------
+Epoch 87/100 - Training...
+  Current Learning Rate: 5.7e-06
+----------------------------------------------------------------------
+Epoch 87/100 | Waktu: 154.59 dtk
+  Loss (Tr/Val)        : 0.0078 / 0.0243
+  Dice Makro (Tr/Val)  : 0.9898 / 0.9707
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9766
+    Erytrhoblast: 0.9474
+    Limfosit  : 0.9475
+    Monosit   : 0.9760
+    Myeloblast: 0.9845
+    Neutrofil : 0.9722
+    Basofil   : 0.9798
+    Limfoblast: 0.9536
+----------------------------------------------------------------------
+Epoch 88/100 - Training...
+  Current Learning Rate: 5.1e-06
+----------------------------------------------------------------------
+Epoch 88/100 | Waktu: 159.49 dtk
+  Loss (Tr/Val)        : 0.0078 / 0.0255
+  Dice Makro (Tr/Val)  : 0.9898 / 0.9694
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9765
+    Erytrhoblast: 0.9477
+    Limfosit  : 0.9464
+    Monosit   : 0.9736
+    Myeloblast: 0.9830
+    Neutrofil : 0.9723
+    Basofil   : 0.9749
+    Limfoblast: 0.9520
+----------------------------------------------------------------------
+Epoch 89/100 - Training...
+  Current Learning Rate: 4.5e-06
+----------------------------------------------------------------------
+Epoch 89/100 | Waktu: 158.11 dtk
+  Loss (Tr/Val)        : 0.0077 / 0.0258
+  Dice Makro (Tr/Val)  : 0.9898 / 0.9687
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9766
+    Erytrhoblast: 0.9484
+    Limfosit  : 0.9470
+    Monosit   : 0.9709
+    Myeloblast: 0.9794
+    Neutrofil : 0.9725
+    Basofil   : 0.9728
+    Limfoblast: 0.9521
+----------------------------------------------------------------------
+Epoch 90/100 - Training...
+  Current Learning Rate: 3.9e-06
+----------------------------------------------------------------------
+Epoch 90/100 | Waktu: 154.58 dtk
+  Loss (Tr/Val)        : 0.0077 / 0.0247
+  Dice Makro (Tr/Val)  : 0.9899 / 0.9706
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9767
+    Erytrhoblast: 0.9478
+    Limfosit  : 0.9466
+    Monosit   : 0.9742
+    Myeloblast: 0.9857
+    Neutrofil : 0.9719
+    Basofil   : 0.9799
+    Limfoblast: 0.9538
+----------------------------------------------------------------------
+Epoch 91/100 - Training...
+  Current Learning Rate: 3.4e-06
+----------------------------------------------------------------------
+Epoch 91/100 | Waktu: 155.48 dtk
+  Loss (Tr/Val)        : 0.0077 / 0.0260
+  Dice Makro (Tr/Val)  : 0.9899 / 0.9685
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9767
+    Erytrhoblast: 0.9477
+    Limfosit  : 0.9482
+    Monosit   : 0.9732
+    Myeloblast: 0.9827
+    Neutrofil : 0.9725
+    Basofil   : 0.9639
+    Limfoblast: 0.9534
+----------------------------------------------------------------------
+Epoch 92/100 - Training...
+  Current Learning Rate: 3.0e-06
+----------------------------------------------------------------------
+Epoch 92/100 | Waktu: 155.46 dtk
+  Loss (Tr/Val)        : 0.0077 / 0.0244
+  Dice Makro (Tr/Val)  : 0.9899 / 0.9708
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9768
+    Erytrhoblast: 0.9466
+    Limfosit  : 0.9487
+    Monosit   : 0.9755
+    Myeloblast: 0.9855
+    Neutrofil : 0.9720
+    Basofil   : 0.9799
+    Limfoblast: 0.9533
+----------------------------------------------------------------------
+Epoch 93/100 - Training...
+  Current Learning Rate: 2.6e-06
+----------------------------------------------------------------------
+Epoch 93/100 | Waktu: 155.31 dtk
+  Loss (Tr/Val)        : 0.0077 / 0.0263
+  Dice Makro (Tr/Val)  : 0.9898 / 0.9686
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9986
+    Eosinofil : 0.9770
+    Erytrhoblast: 0.9423
+    Limfosit  : 0.9497
+    Monosit   : 0.9708
+    Myeloblast: 0.9795
+    Neutrofil : 0.9718
+    Basofil   : 0.9750
+    Limfoblast: 0.9527
+----------------------------------------------------------------------
+Epoch 94/100 - Training...
+  Current Learning Rate: 2.2e-06
+----------------------------------------------------------------------
+Epoch 94/100 | Waktu: 155.59 dtk
+  Loss (Tr/Val)        : 0.0076 / 0.0241
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9709
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9769
+    Erytrhoblast: 0.9482
+    Limfosit  : 0.9483
+    Monosit   : 0.9757
+    Myeloblast: 0.9850
+    Neutrofil : 0.9729
+    Basofil   : 0.9791
+    Limfoblast: 0.9533
+----------------------------------------------------------------------
+Epoch 95/100 - Training...
+  Current Learning Rate: 1.9e-06
+----------------------------------------------------------------------
+Epoch 95/100 | Waktu: 154.62 dtk
+  Loss (Tr/Val)        : 0.0076 / 0.0240
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9716
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9769
+    Erytrhoblast: 0.9496
+    Limfosit  : 0.9517
+    Monosit   : 0.9759
+    Myeloblast: 0.9855
+    Neutrofil : 0.9728
+    Basofil   : 0.9795
+    Limfoblast: 0.9540
+----------------------------------------------------------------------
+Epoch 95: Val Dice Makro ↑ 0.9716. Model disimpan.
+Epoch 96/100 - Training...
+  Current Learning Rate: 1.6e-06
+----------------------------------------------------------------------
+Epoch 96/100 | Waktu: 153.76 dtk
+  Loss (Tr/Val)        : 0.0076 / 0.0254
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9700
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9769
+    Erytrhoblast: 0.9473
+    Limfosit  : 0.9485
+    Monosit   : 0.9697
+    Myeloblast: 0.9852
+    Neutrofil : 0.9713
+    Basofil   : 0.9801
+    Limfoblast: 0.9523
+----------------------------------------------------------------------
+Epoch 97/100 - Training...
+  Current Learning Rate: 1.4e-06
+----------------------------------------------------------------------
+Epoch 97/100 | Waktu: 155.28 dtk
+  Loss (Tr/Val)        : 0.0076 / 0.0239
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9714
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9771
+    Erytrhoblast: 0.9482
+    Limfosit  : 0.9510
+    Monosit   : 0.9766
+    Myeloblast: 0.9854
+    Neutrofil : 0.9728
+    Basofil   : 0.9796
+    Limfoblast: 0.9533
+----------------------------------------------------------------------
+Epoch 98/100 - Training...
+  Current Learning Rate: 1.2e-06
+----------------------------------------------------------------------
+Epoch 98/100 | Waktu: 154.43 dtk
+  Loss (Tr/Val)        : 0.0076 / 0.0242
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9712
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9769
+    Erytrhoblast: 0.9468
+    Limfosit  : 0.9497
+    Monosit   : 0.9759
+    Myeloblast: 0.9854
+    Neutrofil : 0.9727
+    Basofil   : 0.9798
+    Limfoblast: 0.9546
+----------------------------------------------------------------------
+Epoch 99/100 - Training...
+  Current Learning Rate: 1.1e-06
+----------------------------------------------------------------------
+Epoch 99/100 | Waktu: 154.16 dtk
+  Loss (Tr/Val)        : 0.0076 / 0.0242
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9710
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9776
+    Erytrhoblast: 0.9471
+    Limfosit  : 0.9488
+    Monosit   : 0.9761
+    Myeloblast: 0.9854
+    Neutrofil : 0.9721
+    Basofil   : 0.9799
+    Limfoblast: 0.9534
+----------------------------------------------------------------------
+Epoch 100/100 - Training...
+  Current Learning Rate: 1.0e-06
+Epoch 100/100 | Waktu: 154.82 dtk
+  Loss (Tr/Val)        : 0.0075 / 0.0245
+  Dice Makro (Tr/Val)  : 0.9900 / 0.9710
+  --- Dice Per Kelas (Validasi) ---
+    Background: 0.9987
+    Eosinofil : 0.9768
+    Erytrhoblast: 0.9485
+    Limfosit  : 0.9479
+    Monosit   : 0.9752
+    Myeloblast: 0.9853
+    Neutrofil : 0.9724
+    Basofil   : 0.9805
+    Limfoblast: 0.9541
+----------------------------------------------------------------------
+--- Training Selesai. ---

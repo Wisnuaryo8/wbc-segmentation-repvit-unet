@@ -1,0 +1,33 @@
+# Settings of the thesis run: Kaggle, 2x Tesla T4, 100 epochs.
+# Override any key from the command line, e.g.
+#   wbcseg train --config configs/repvit_m1_5_320.yaml --set data.image_dir=/path/to/images
+
+data:
+  image_dir: /kaggle/input/data9classv3/dataset9classv3/train
+  mask_dir: /kaggle/input/data9classv3/dataset9classv3/generated_masks_multiclass
+  mask_suffix: _mask.png          # image "abc.jpg" pairs with mask "abc_mask.png"
+  image_size: [320, 320]          # height, width
+  normalization: xception         # mean/std 0.5, the preprocessing used for training
+  val_fraction: 0.10              # of the whole dataset
+  test_fraction: 0.10             # of the whole dataset
+  split_seed: 42
+  num_workers: 4
+
+model:
+  backbone: repvit_m1_5.dist_450e_in1k
+  num_classes: 9                  # background + 8 cell types
+  in_channels: 3
+  pretrained: true                # ImageNet weights for the encoder
+
+train:
+  epochs: 100
+  batch_size: 32
+  learning_rate: 1.0e-4
+  min_learning_rate: 1.0e-6       # floor of the cosine schedule
+  weight_decay: 0.01              # AdamW default
+  dice_weight: 0.5                # loss = 0.5 * Dice + 0.5 * CrossEntropy
+  ce_weight: 0.5
+  amp: false                      # mixed precision, useful on GPUs with 8 GB or less
+  seed: 42
+
+output_dir: outputs/repvit_m1_5_320
