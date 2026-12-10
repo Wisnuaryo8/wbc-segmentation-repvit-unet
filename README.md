@@ -95,8 +95,6 @@ notebooks into Kaggle and set the input paths in their second section:
 - [`notebooks/2_evaluate.ipynb`](notebooks/2_evaluate.ipynb): score a checkpoint on a labelled
   folder, then segment new images.
 
-While this repo is private, add a GitHub token as a Kaggle secret named `GITHUB_TOKEN`.
-
 ### Locally
 
 Python 3.10 or newer.
